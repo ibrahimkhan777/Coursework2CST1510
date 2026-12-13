@@ -1,0 +1,5 @@
+  Srv-01 , used=87 , total=100
+SRV-02,USED=120,TOTAL=100
+  srv-03  , used = 45 , total = 100
+Srv-04 , Used = 93 , Total=100
+  SRV-05, used=100, total=100
